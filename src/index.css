@@ -1,0 +1,15 @@
+:root {
+  --primary: #0b3d91; /* azul marino */
+  --primary-dark: #08306b;
+  --accent: #1f6feb;
+  --bg: #f2f6fb;
+  --card-bg: #ffffff;
+  --text: #111827;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
