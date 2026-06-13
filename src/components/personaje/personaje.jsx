@@ -18,3 +18,5 @@ PersonajeCard.propTypes = {
     especie: PropTypes.string.isRequired,
     imagen: PropTypes.string.isRequired,
 };
+
+export default PersonajeCard;

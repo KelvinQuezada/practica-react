@@ -18,3 +18,5 @@ ConceptoCard.propTypes = {
     titulo: PropTypes.string.isRequired,
     descripcion: PropTypes.string.isRequired,
 };
+
+export default ConceptoCard;

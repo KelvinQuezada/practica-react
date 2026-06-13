@@ -16,7 +16,13 @@ export const MateriaItem = ({ icono, nombre, descripcion }) => {
 };
 
 MateriaItem.propTypes = {
-    icono: PropTypes.node.isRequired,
+    icono: PropTypes.node,
     nombre: PropTypes.string.isRequired,
     descripcion: PropTypes.string.isRequired,
 };
+
+MateriaItem.defaultProps = {
+    icono: null,
+};
+
+export default MateriaItem;
